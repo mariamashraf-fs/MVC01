@@ -10,7 +10,7 @@ namespace MVC01.Controllers
         {
             return View();
         }
-
+        [NonAction]
         public IActionResult Privacy()
         {
             return View();
